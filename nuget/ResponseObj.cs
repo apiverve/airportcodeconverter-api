@@ -56,6 +56,9 @@ namespace APIVerve.API.AirportCodeConverter
         [JsonProperty("country")]
         public string Country { get; set; }
 
+        [JsonProperty("found")]
+        public bool? Found { get; set; }
+
         [JsonProperty("elevation")]
         public long? Elevation { get; set; }
 
@@ -68,8 +71,8 @@ namespace APIVerve.API.AirportCodeConverter
         [JsonProperty("timezone")]
         public string Timezone { get; set; }
 
-        [JsonProperty("found")]
-        public bool? Found { get; set; }
+        [JsonProperty("isClosed")]
+        public bool? IsClosed { get; set; }
     }
 
     public partial class Premium
