@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_airportcodeconverter: ^1.2.7
+  apiverve_airportcodeconverter: ^1.2.8
 ```
 
 Then run:
@@ -60,11 +60,12 @@ void main() async {
     "city": "Kansas City",
     "state": "Missouri",
     "country": "US",
+    "found": true,
     "elevation": 1026,
-    "latitude": 39.2976,
-    "longitude": -94.7139,
+    "latitude": 39.2975997925,
+    "longitude": -94.7138977051,
     "timezone": "America/Chicago",
-    "found": true
+    "isClosed": false
   }
 }
 ```

@@ -64,11 +64,12 @@ class AirportcodeconverterData {
   String? city;
   String? state;
   String? country;
+  bool? found;
   num? elevation;
   num? latitude;
   num? longitude;
   String? timezone;
-  bool? found;
+  bool? isClosed;
 
   AirportcodeconverterData({
     this.input,
@@ -79,11 +80,12 @@ class AirportcodeconverterData {
     this.city,
     this.state,
     this.country,
+    this.found,
     this.elevation,
     this.latitude,
     this.longitude,
     this.timezone,
-    this.found,
+    this.isClosed,
   });
 
   factory AirportcodeconverterData.fromJson(Map<String, dynamic> json) => AirportcodeconverterData(
@@ -95,11 +97,12 @@ class AirportcodeconverterData {
       city: json['city'],
       state: json['state'],
       country: json['country'],
+      found: json['found'],
       elevation: json['elevation'],
       latitude: json['latitude'],
       longitude: json['longitude'],
       timezone: json['timezone'],
-      found: json['found'],
+      isClosed: json['isClosed'],
     );
 }
 
