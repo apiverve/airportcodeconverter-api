@@ -33,11 +33,12 @@ declare module '@apiverve/airportcodeconverter' {
       city:      null | string;
       state:     null | string;
       country:   null | string;
+      found:     boolean | null;
       elevation: number | null;
       latitude:  number | null;
       longitude: number | null;
       timezone:  null | string;
-      found:     boolean | null;
+      isClosed:  boolean | null;
   }
 
   export default class airportcodeconverterWrapper {
